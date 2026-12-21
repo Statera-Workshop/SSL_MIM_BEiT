@@ -1,0 +1,17 @@
+{
+ "name": "ssl_beit",
+ "group": "SSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "linear-probe top-1 (36 classes)",
+ "value": 0.8371,
+ "chance": 0.5374,
+ "first10_loss": 5.014,
+ "last10_loss": 2.5178,
+ "gpu_h": 0.103,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-21 14:41",
+ "notes": "BEiT (Bao et al. 2022): blockwise masking 40 %, predict the visual token of masked patches. Workshop: visual tokens = k-means codebook (512) of 8x8 patch pixels fitted on the train crops, instead of the DALL-E dVAE tokenizer; pre-training 4000 steps x 128 crops; probe on 26716 / 6699 crops; seed 777"
+}
